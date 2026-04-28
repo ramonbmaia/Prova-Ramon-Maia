@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneio do Reino</title>
+</head>
+<body>
+    <h1>Acesso ao Castelo</h1>
+    <label>Idade:</label>
+    <input id="idade" type="number" placeholder="Informe sua idade">
+    <label>Possui espada?</label>
+    <input id="espada" type="text" placeholder="Sim ou não?">
+    <button onclick="entrar()">Entrar</button>
+    <div id="msgRetorno"></div>
+
+    <script>
+        function entrar() {
+            let idade = document.getElementById("idade").value;
+            let espada = document.getElementById("espada").value;
+
+            if (idade >= 16 && espada === "sim") {
+                return(document.getElementById("msgRetorno").innerText = "Pode participar do torneio!");
+            } else {
+                return(document.getElementById("msgRetorno").innerText = "Não pode participar do torneio!");
+            }
+        }
+    </script>
+</body>
+</html>

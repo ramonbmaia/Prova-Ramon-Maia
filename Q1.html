@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrada do Castelo</title>
+</head>
+<body>
+    <h1>Acesso ao Castelo</h1>
+    <label>Idade:</label>
+    <input id="idade" type="number" placeholder="Informe sua idade">
+    <button onclick="fazerLogin()">Entrar</button>
+    <div id="msgRetorno"></div>
+
+    <script>
+        function fazerLogin() {
+            const idade = document.getElementById("idade").value;
+
+            if (idade >= 18) {
+                return(document.getElementById("msgRetorno").innerText = "Acesso liberado!");
+            } else {
+                return(document.getElementById("msgRetorno").innerText = "Idade insuficiente. Acesso negado!");
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baú Mágico</title>
+</head>
+<body>
+    <h1>Abrir o baú mágico</h1>
+    <input id="campoSenha" type="password" placeholder="Informe a senha">
+    <button onclick="abrir()">Abrir</button>
+    <div id="retorno"></div>
+
+    <script>
+        function abrir() {
+            const senhaCorreta = "ouro";
+            let campoSenha = document.getElementById("campoSenha").value;
+
+            while (campoSenha !== senhaCorreta) {
+            return(document.getElementById("retorno").innerHTML = "Senha incorreta!");
+            } if (senhaCorreta) {
+            document.getElementById("retorno").innerHTML = "Tesouro Liberado!";
+            }
+        }
+    </script>
+</body>
+</html>
